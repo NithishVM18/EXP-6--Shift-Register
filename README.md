@@ -20,9 +20,11 @@ else Q <= {Q[2:0], sin};   // shift left, sin enters at LSB
 Serial output: sout = Q[3]   (the bit about to be shifted out)
 
 ## Design / RTL Program
+<img width="1907" height="580" alt="Screenshot 2026-12-01 121228" src="https://github.com/user-attachments/assets/199593bb-9fb4-436c-a201-85fcfc8d9a93" />
 
 Testbench Program
 
+<img width="1915" height="1053" alt="Screenshot 2026-12-01 121554" src="https://github.com/user-attachments/assets/62f10610-44a0-4409-8292-eb92fe4dd2de" />
 
 
 
@@ -82,28 +84,10 @@ Q(next) = {Q[2:0], sin}
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected operation table.
 
 ## Output
+<img width="1912" height="777" alt="expt6" src="https://github.com/user-attachments/assets/c69d28f0-2cc2-40ea-ab55-c358c03a4e88" />
 
+<img width="1897" height="800" alt="expt6-2" src="https://github.com/user-attachments/assets/30e1c641-cfd2-4bc8-a5a3-92a3d4c7c376" />
 
-
-## Viva-Voce Questions
-
-●	What is a shift register, and what are its four basic types (SISO, SIPO, PISO, PIPO)?
-
-●	How does a SIPO shift register differ from a PISO shift register?
-
-●	How many clock pulses are required to fully load a 4-bit SIPO shift register with serial data?
-
-●	How would you modify the design to shift right instead of left?
-
-●	How would you convert this SIPO register into a Serial-In Serial-Out (SISO) register?
-
-●	What is the purpose of the asynchronous reset in this design?
-
-●	Why is a VCD file generated, and what does $dumpvars(0, tb) do?
-
-●	How can a shift register be used to implement a ring counter or Johnson counter?
-
-●	What is the difference between a shift register built from D flip-flops versus one described behaviourally in Verilog, in terms of simulation versus synthesis?
 
 ## Result
 
