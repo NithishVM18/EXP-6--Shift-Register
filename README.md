@@ -86,8 +86,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 <img width="1912" height="777" alt="expt6" src="https://github.com/user-attachments/assets/c69d28f0-2cc2-40ea-ab55-c358c03a4e88" />
-<br><br>
-<img width="1897" height="800" alt="expt6-2" src="https://github.com/user-attachments/assets/30e1c641-cfd2-4bc8-a5a3-92a3d4c7c376" />
+
 
 
 ## Result
