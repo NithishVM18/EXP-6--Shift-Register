@@ -31,6 +31,7 @@ Testbench Program
 ## Operation / Truth Table
 
 Register contents after each active clock edge (sin sequence = 1, 0, 1, 1)
+
 <img width="406" height="181" alt="image" src="https://github.com/user-attachments/assets/7a5c1c67-a5d5-4160-938b-3647f8630dd7" />
 
 ## Simulation Procedure
@@ -85,7 +86,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 <img width="1912" height="777" alt="expt6" src="https://github.com/user-attachments/assets/c69d28f0-2cc2-40ea-ab55-c358c03a4e88" />
-
+<br><br>
 <img width="1897" height="800" alt="expt6-2" src="https://github.com/user-attachments/assets/30e1c641-cfd2-4bc8-a5a3-92a3d4c7c376" />
 
 
